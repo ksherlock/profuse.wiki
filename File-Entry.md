@@ -45,11 +45,11 @@ The storage type is stored in the high 4 bits.  Valid values are:
 
 | $01 | [Seedling File](SeedlingFile.md) |
 |:----|:---------------------------------|
-| $02 | [Sapling File](SaplingFile.md)   |
-| $03 | [Tree File](TreeFile.md)         |
-| $04 | [Apple II Pascal Area](PascalArea.md) |
-| $05 | [Extended File](ExtendedFile.md) |
-| $0D | [Directory](DirectoryFile.md)    |
+| $02 | [Sapling File](Sapling-File.md)   |
+| $03 | [Tree File](Tree-File.md)         |
+| $04 | [Apple II Pascal Area](Pascal-Area.md) |
+| $05 | [Extended File](Extended-File.md) |
+| $0D | [Directory](Directory-File.md)    |
 | $0E | Subdirectory Key Block           |
 | $0F | Volume Key Block                 |
 
