@@ -43,13 +43,13 @@ This is the file entry, as originally defined in ProDOS/SOS.
 
 The storage type is stored in the high 4 bits.  Valid values are:
 
-| $01 | [Seedling File](SeedlingFile.md) |
+| $01 | [Seedling File](Seedling File.md) |
 |:----|:---------------------------------|
-| $02 | [Sapling File](Sapling-File.md)   |
-| $03 | [Tree File](Tree-File.md)         |
-| $04 | [Apple II Pascal Area](Pascal-Area.md) |
-| $05 | [Extended File](Extended-File.md) |
-| $0D | [Directory](Directory-File.md)    |
+| $02 | [Sapling File](Sapling File.md)   |
+| $03 | [Tree File](Tree File.md)         |
+| $04 | [Apple II Pascal Area](Pascal Area.md) |
+| $05 | [Extended File](Extended File.md) |
+| $0D | [Directory](Directory File.md)    |
 | $0E | Subdirectory Key Block           |
 | $0F | Volume Key Block                 |
 
