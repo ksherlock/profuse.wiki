@@ -43,7 +43,7 @@ This is the file entry, as originally defined in ProDOS/SOS.
 
 The storage type is stored in the high 4 bits.  Valid values are:
 
-| $01 | [Seedling File](Seedling-File.md) |
+| $01 | [Seedling File](Seedling-File) |
 |:----|:---------------------------------|
 | $02 | [Sapling File](Sapling File.md)   |
 | $03 | [Tree File](Tree File.md)         |
