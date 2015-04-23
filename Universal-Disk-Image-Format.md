@@ -59,10 +59,10 @@ Bit flags pertaining to the disk image.  Undefined bits should be set to 0.
 | **Bit** | **Description** |
 |:--------|:----------------|
 | 31      | If this bit is set, the disk is locked. |
-| 8       | If this bit is set, bits 0--7 are valid.  If this bit is not set, a <br> volume number of 254 should be assumed  <br>
-<tr><td> 0--7    </td><td> The DOS 3.3 volume number (0--254).  Only valid if bit 8 is set </td></tr></tbody></table>
+| 8       | If this bit is set, bits 0--7 are valid.  If this bit is not set, a <br> volume number of 254 should be assumed |
+| 0--7   | The DOS 3.3 volume number (0--254).  Only valid if bit 8 is set |
 
-<h2>blocks
+## blocks
 The number of 512-byte blocks in the disk image.  For Non-ProDOS Order disk images, this field should be 0.
 
 ## data\_offset
