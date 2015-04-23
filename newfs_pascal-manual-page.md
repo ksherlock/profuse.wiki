@@ -12,7 +12,8 @@ newfs\_pascal -- Create a new pascal file system
 
 # OPTIONS
 
-| `-v volume_name` | Specify the volume name. Default is based on the file name. |
+| Flag             | Effect                                                      |
 |:-----------------|:------------------------------------------------------------|
+| `-v volume_name` | Specify the volume name. Default is based on the file name. |
 | `-s size`        | Specify the file size, in blocks.  May use K or M qualifier.  Default is 1600 blocks (800k) |
 | `-f format`      | Specify the file format.  Default is based on file name.    |
